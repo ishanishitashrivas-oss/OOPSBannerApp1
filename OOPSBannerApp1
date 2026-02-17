@@ -1,0 +1,11 @@
+public class OOPSBannerAPP1 {   // renamed to match the filename
+
+    public static void main(String[] args) {
+        System.out.println(" ***** " + " " + " ***** " + " " + " ****** " + " " +"******* ");
+        System.out.println(" ** ** " + " " + " ** ** " + " " + " **  ** " + " " +"****");
+        System.out.println(" ** ** " + " " + " ** ** " + " " + " **  ** " + " " +"** ");
+        System.out.println(" ** ** " + " " + " ** ** " + " " + " ****** " + " " +"******* ");
+        System.out.println(" ** ** " + " " + " ** ** " + " " + " ** " + " " + "       **");
+        System.out.println(" ** ** " + " " + " ** ** " + " " + " ** " + " " + "     ****");
+        System.out.println(" ***** " + " " + " ***** " + " " + " ** " + " " + "   ******* ");
+    }
